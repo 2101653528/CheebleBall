@@ -9,9 +9,9 @@
 
 > 基于 STM32F030 的低功耗轻量化球形机器人旋转臂硬件系统，单臂重量仅 100g，静态电流低于 90μA。
 
-<p align="center">
-  <img src="pcb_top.jpg" alt="PCB Top View" width="400" />
-  <br/>
+<img width="1704" height="1279" alt="微信图片_20260615175526" src="https://github.com/user-attachments/assets/e1159e0f-3506-4851-9a59-66f181609256" />
+
+
   <i>球形机器人旋转臂 PCB 实物图（嘉立创EDA设计，双面板）</i>
 </p>
 
